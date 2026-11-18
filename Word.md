@@ -15,3 +15,5 @@ variable word mood = “I am feeling”;
 mood = mood + “ good!”;
 print(mood); //The program outputs “I am feeling good!”
 ```
+
+For users that are experienced with other programming languages, Swine does not have an equivalent to “char”. Instead define a word variable with a value of one character.
