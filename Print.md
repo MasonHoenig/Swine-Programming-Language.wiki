@@ -1,5 +1,5 @@
 # Keyword: Print
-Outputs the value or variables or text in quotation marks.
+Outputs the value of variables or text in quotation marks.
 
 ## Example 1:
 ```
