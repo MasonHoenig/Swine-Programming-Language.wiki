@@ -1,4 +1,12 @@
-Keywords are words that trigger a specific functionality within the program. Because of that, they cannot be redefined nor can variables and functions share a name with them. They are written at the beginning of a statement and each keyword’s line must be written in a specific format to execute properly.
+Keywords are words that trigger a specific functionality within the program. Because of that, they cannot be redefined nor can [variables](https://github.com/MasonHoenig/Swine-Programming-Language/wiki/Variables) and [functions](https://github.com/MasonHoenig/Swine-Programming-Language/wiki/Function) share a name with them. They are written at the beginning of a statement and each keyword’s line must be written in a specific format to execute properly.
 
 # List of keywords:
-(Put links to keyword pages when they are made)
+* [Variable](https://github.com/MasonHoenig/Swine-Programming-Language/wiki/Variable)
+* [Function](https://github.com/MasonHoenig/Swine-Programming-Language/wiki/Function)
+* [Return](https://github.com/MasonHoenig/Swine-Programming-Language/wiki/Return)
+* [If](https://github.com/MasonHoenig/Swine-Programming-Language/wiki/If)
+* [Else](https://github.com/MasonHoenig/Swine-Programming-Language/wiki/Else)
+* [While](https://github.com/MasonHoenig/Swine-Programming-Language/wiki/While)
+* [For](https://github.com/MasonHoenig/Swine-Programming-Language/wiki/For)
+* [Break](https://github.com/MasonHoenig/Swine-Programming-Language/wiki/Break)
+* [Print](https://github.com/MasonHoenig/Swine-Programming-Language/wiki/Print)
