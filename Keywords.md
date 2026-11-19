@@ -10,3 +10,4 @@ Keywords are words that trigger a specific functionality within the program. Bec
 * [For](https://github.com/MasonHoenig/Swine-Programming-Language/wiki/For)
 * [Break](https://github.com/MasonHoenig/Swine-Programming-Language/wiki/Break)
 * [Print](https://github.com/MasonHoenig/Swine-Programming-Language/wiki/Print)
+* [Read](https://github.com/MasonHoenig/Swine-Programming-Language/wiki/Read)
