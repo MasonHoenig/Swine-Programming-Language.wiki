@@ -3,7 +3,7 @@ The conditions of [if](https://github.com/MasonHoenig/Swine-Programming-Language
 # List of comparisons:
 * < (less than)
 * <= (less than or equal to)
-* > (greater than)
-* < (greater than or equal to)
+* \> (greater than)
+* \>= (greater than or equal to)
 * == (is equal to)
 * != (is not equal to)
