@@ -1,5 +1,5 @@
 # Keyword: Break
-Ends the current while or for loop
+Ends the current [while](https://github.com/MasonHoenig/Swine-Programming-Language/wiki/While) or [for](https://github.com/MasonHoenig/Swine-Programming-Language/wiki/For) loop
 
 ## Example:
 ```
