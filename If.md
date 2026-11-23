@@ -1,5 +1,5 @@
 # Keyword: If
-An if statement will execute the code in braces if the condition defined in parenthesis is met.
+An if statement will execute the code in braces if the condition defined in parenthesis is met. Conditions operate by [comparing](https://github.com/MasonHoenig/Swine-Programming-Language/wiki/Comparisons) values.
 
 ## Example:
 ```
