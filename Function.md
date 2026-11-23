@@ -10,7 +10,7 @@ function void func(variable number x) {
 ## Example 2:
 ```
 function number add(variable number x, variable number y) {
-     variable number z = x + y
+     variable number z = x + y;
      return z;
 }
 ```
