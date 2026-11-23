@@ -1,5 +1,5 @@
 # Variable Type: Decimal
-“Decimal” is Swine’s equivalent of “float” or “double”. Like [number](https://github.com/MasonHoenig/Swine-Programming-Language/wiki/Number), it stores the value of numbers but can support decimal places.
+“Decimal” is Swine’s equivalent of “double”. Like [number](https://github.com/MasonHoenig/Swine-Programming-Language/wiki/Number), it stores the value of numbers but can support decimal places.
 
 ## Example:
 ```
