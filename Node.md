@@ -2,4 +2,4 @@ Nodes act as objects that allow for navigation to other nodes. They function sim
 
 # Helper Methods:
 * [OptionSet and Option](https://github.com/MasonHoenig/Swine-Programming-Language/wiki/OptionSet-and-Option)
-* Goto
+* [Goto](https://github.com/MasonHoenig/Swine-Programming-Language/wiki/Goto)
