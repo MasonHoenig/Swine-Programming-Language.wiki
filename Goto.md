@@ -1,0 +1,1 @@
+Goto transfers program execution from the current [node](https://github.com/MasonHoenig/Swine-Programming-Language/wiki/Node) to the specified destination node when invoked.
