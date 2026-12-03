@@ -6,3 +6,4 @@ Welcome to the Swine-Programming-Language wiki! Swine is a programming language 
 * [Variables](https://github.com/MasonHoenig/Swine-Programming-Language/wiki/Variables)
 * [Arithmetic Operations](https://github.com/MasonHoenig/Swine-Programming-Language/wiki/Arithmetic-Operations)
 * [Comparisons](https://github.com/MasonHoenig/Swine-Programming-Language/wiki/Comparisons)
+* [Nodes](https://github.com/MasonHoenig/Swine-Programming-Language/wiki/Node)
