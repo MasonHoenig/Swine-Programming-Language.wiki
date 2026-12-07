@@ -3,7 +3,7 @@ A for loop must define a [variable](https://github.com/MasonHoenig/Swine-Program
 
 ## Example:
 ```
-for (variable number i = 0; i < 10; i++) {
+for (variable number i = 0, i < 10, i++) {
      x = x + i;
 }
 ```
