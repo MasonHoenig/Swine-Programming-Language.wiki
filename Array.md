@@ -3,13 +3,13 @@ Arrays are used to store a series of [variables](https://github.com/MasonHoenig/
 
 #Example:
 ```
-variable array number odd = [1, 3, 5, 7, 9];
+array number odd[5] = [1, 3, 5, 7, 9];
 print(odd[2]); // outputs "5"
 ``` 
 
 One an array has been initialized, you cannot call upon an index outside of the array.
 #Example 2:
 ```
-variable array word bestAnimes = ["Jojo's Bizzare Adventure", "Fullmetal Alchemist", "Code Geass"];
+array word bestAnimes[3] = ["Jojo's Bizzare Adventure", "Fullmetal Alchemist", "Code Geass"];
 print(bestAnimes[8]); // error: out of bounds
 ```
