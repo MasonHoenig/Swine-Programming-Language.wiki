@@ -1,6 +1,6 @@
-Users manipulate the value of numbers using mathmaticall equations. Swine supports the use of addition, subtratcion, multiplication, division, and modulos. Bare in mind that the order of opperations is used in equations, so operations in paranthesis will be performed first, multiplication and division will be performed before addition and subtraction, and operations will be performed leftmost to rightmost.
+Swine supports addition, subtraction, multiplication, division, and modulo operations. Standard order of operations are used, so operations in parenthesis come first, followed by multiplication and division, then addition and subtraction.
 
-Also bare in mind that in order for equations to handle decimal places, you must define a [decimal variable](https://github.com/MasonHoenig/Swine-Programming-Language/wiki/Decimal). To learn about how integer variables handle decimal places, visit the [number page](https://github.com/MasonHoenig/Swine-Programming-Language/wiki/Number).
+Additionally, floating-point values are defined as [decimal variable](https://github.com/MasonHoenig/Swine-Programming-Language/wiki/Decimal). To learn about how integer variables handle decimal places, visit the [number page](https://github.com/MasonHoenig/Swine-Programming-Language/wiki/Number). Automatic type conversion is not supported.
 
 ## Modulo (%)
 Modulo finds the remainder after dividing the first number by the second number.
