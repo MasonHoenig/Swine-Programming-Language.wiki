@@ -9,5 +9,5 @@ Welcome to the Swine Programming Language wiki! Swine is a programming language 
 * [Nodes](https://github.com/MasonHoenig/Swine-Programming-Language/wiki/Node)
 
 #Running Swine
-* [Windows]()
+* [Windows](https://github.com/MasonHoenig/Swine-Programming-Language/wiki/Running-Swine-on-Windows)
 * [Linux]()
