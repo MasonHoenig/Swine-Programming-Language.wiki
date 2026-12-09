@@ -2,7 +2,7 @@
 
 The Swine repo comes with a convenient [shell script](../blob/main/Source Code/build.sh) for building the compiler program from the provided source code.
 
-#Using the shell script to build the compiler.
+# Using the shell script to build the compiler.
 The provided script should be executable be default, but if for whatever reason it isn't you can use the standard `chmod u+x (path_to_file)`.
 
 Assuming it is executable, it's as easy as `build.sh (file_to_compile)`. This will build the compiler from scratch and generate two files: "compiler.exe" and "output.exe".
