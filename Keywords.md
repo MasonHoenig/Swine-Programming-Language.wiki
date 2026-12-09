@@ -3,7 +3,7 @@ Keywords trigger a specific functionality within the program. Because of that, t
 # List of keywords:
 * [Variable](https://github.com/MasonHoenig/Swine-Programming-Language/wiki/Variable)
 * [Function](https://github.com/MasonHoenig/Swine-Programming-Language/wiki/Function)
-* [If - Else if - Else](https://github.com/MasonHoenig/Swine-Programming-Language/wiki/If)
+* [If, Else if, Else](https://github.com/MasonHoenig/Swine-Programming-Language/wiki/If)
 * [Array](https://github.com/MasonHoenig/Swine-Programming-Language/wiki/Array)
 * [While](https://github.com/MasonHoenig/Swine-Programming-Language/wiki/While)
 * [For](https://github.com/MasonHoenig/Swine-Programming-Language/wiki/For)
