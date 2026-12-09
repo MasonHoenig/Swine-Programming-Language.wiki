@@ -1,8 +1,8 @@
 # Data Structure: Array
-Arrays store a series of [variables](https://github.com/MasonHoenig/Swine-Programming-Language/wiki/Variables) in a single, ordered collection, making them easier to manage and keep track of. Keep two rules in mind when working with arrays:
+An array is a collection of elements of a single type, accessed directly by their position (index) in the collection. Two properties to keep in mind:
 
- - Indexing starts at 0. The first element is at index 0, the second at index 1, and so on.
- - All elements must share the same type. An array can't mix, for example, integers and strings.
+- Indexing is zero-based. An index is an offset from the start of the array, so the first element is at index 0. An array with n elements has valid indexes 0 through n - 1, and accessing an index outside that range is an error.
+- Every element must be of the array's declared type (for example, an array of number can't hold a text value).
 
 ## Example:
 ```
