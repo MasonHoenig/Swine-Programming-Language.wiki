@@ -1,5 +1,8 @@
 # Data Structure: Array
-Arrays are used to store a series of [variables](https://github.com/MasonHoenig/Swine-Programming-Language/wiki/Variables) so they're eaiser to keep track of. There are two important things to keep in mind when working with arrays. Firstly, counting indexes starts at 0. Secondly, all variables must be of the same type.
+Arrays store a series of [variables](https://github.com/MasonHoenig/Swine-Programming-Language/wiki/Variables) in a single, ordered collection, making them easier to manage and keep track of. Keep two rules in mind when working with arrays:
+
+ - Indexing starts at 0. The first element is at index 0, the second at index 1, and so on.
+ - All elements must share the same type. An array can't mix, for example, integers and strings.
 
 ## Example:
 ```
