@@ -1,4 +1,3 @@
-# Keyword: Print
 Outputs the value of [variables](https://github.com/MasonHoenig/Swine-Programming-Language/wiki/Variables) or text in quotation marks.
 
 ## Example 1:
