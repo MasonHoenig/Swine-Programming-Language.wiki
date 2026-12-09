@@ -8,6 +8,6 @@ Welcome to the Swine Programming Language wiki! Swine is a programming language 
 * [Comparisons](https://github.com/MasonHoenig/Swine-Programming-Language/wiki/Comparisons)
 * [Nodes](https://github.com/MasonHoenig/Swine-Programming-Language/wiki/Node)
 
-#Running Swine
+# Running Swine
 * [Windows](https://github.com/MasonHoenig/Swine-Programming-Language/wiki/Running-Swine-on-Windows)
 * [Linux](https://github.com/MasonHoenig/Swine-Programming-Language/wiki/Running-Swine-on-Linux)
