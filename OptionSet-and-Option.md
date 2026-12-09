@@ -1,4 +1,4 @@
-An Option is a built in helper function, used to display text (print), take user input (read), and invoke [Nodes](https://github.com/MasonHoenig/Swine-Programming-Language/wiki/Node). An Option must be contained within an OptionSet; they cannot be called on its own. Within an Option, [Goto](https://github.com/MasonHoenig/Swine-Programming-Language/wiki/Goto) may be used to invoke other Nodes. Goto can only be used within an option and may not be called on its own. 
+An Option is a built in helper function, used to display text ([print](https://github.com/MasonHoenig/Swine-Programming-Language/wiki/Print)), take user input ([read](https://github.com/MasonHoenig/Swine-Programming-Language/wiki/Read)), and invoke [Nodes](https://github.com/MasonHoenig/Swine-Programming-Language/wiki/Node). An Option must be contained within an OptionSet; they cannot be called on its own. Within an Option, [Goto](https://github.com/MasonHoenig/Swine-Programming-Language/wiki/Goto) may be used to invoke other Nodes. Goto can only be used within an option and may not be called on its own. 
 
 ## Example:
 An option set can be declared like this:
