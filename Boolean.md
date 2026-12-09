@@ -4,7 +4,7 @@ A Boolean is a true or false value, stored as 1 or 0 respectively. Booleans can 
 ```
 variable bool finalFantasyXisPeak = true;
 if (finalFantasyXisPeak) {
-     print(“SO TRUE BESTIE!!!”);     // Since the Boolean value is true, the condition in the If statement is always met
+     print(“SO TRUE BESTIE!!!”);     // Since the Boolean value is true, the condition is always met
 } else {
      print(“You have garbage taste”);
 } 
