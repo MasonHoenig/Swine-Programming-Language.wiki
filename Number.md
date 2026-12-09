@@ -1,14 +1,13 @@
-# Variable Type: Number
-“Number” is Swine’s equivalent of “int” or “integer”. It stores the value of positive and negative whole numbers. When an equation that involves a decimal point is used (such as division), the program will treat it as if the decimal point does not exist.
+A Number is an integer value that stores the value of whole numbers. When two integers are divided, the result remains an integer. The fractional part is truncated toward zero rather than rounded. 
 
 ## Example 1:
 ```
 variable number x = 5;
-x = x + 3; 	//The value of x is now 8
+x = x + 3; 	// x = 8
 ```
 
 ## Example 2:
 ```
 variable number x = 9;
-x = x / 2; 	//The value of x is now 4
+x = x / 2; 	// x = 4
 ```
