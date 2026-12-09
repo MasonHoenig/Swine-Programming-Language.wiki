@@ -1,6 +1,6 @@
 # Running Swine using Linux.
 
-The Swine repo comes with a convenient [shell script](../blob/main/Source Code/build.sh) for building the compiler program from the provided source code.
+The Swine repo comes with a convenient [shell script](../blob/main/Source\ Code/build.sh) for building the compiler program from the provided source code.
 
 # Using the shell script to build the compiler.
 The provided script should be executable be default, but if for whatever reason it isn't you can use the standard `chmod u+x (path_to_file)`.
