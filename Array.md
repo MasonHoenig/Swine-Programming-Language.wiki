@@ -1,4 +1,4 @@
-# Keyword: Array
+# Data Structure: Array
 Arrays are used to store a series of [variables](https://github.com/MasonHoenig/Swine-Programming-Language/wiki/Variables) so they're eaiser to keep track of. There are two important things to keep in mind when working with arrays. Firstly, counting indexes starts at 0. Secondly, all variables must be of the same type.
 
 ## Example:
